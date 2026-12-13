@@ -1,20 +1,8 @@
 {
   "timing": {
-    "gemma3:1b + few-shot": {
-      "media_s": 0.37538899270016374,
-      "max_s": 0.5353113780001877
-    },
-    "gemma3:1b-it-qat + few-shot": {
-      "media_s": 0.36280000154988556,
-      "max_s": 0.47270793699954083
-    },
-    "gemma3:1b-it-q8_0 + few-shot": {
-      "media_s": 0.3703943566500129,
-      "max_s": 0.5254225660000884
-    },
-    "gemma3:1b-it-fp16 + few-shot": {
-      "media_s": 0.4636022110500562,
-      "max_s": 0.6376058920004652
+    "gemma3:1b-it-q8_0": {
+      "media_s": 0.39568807355026364,
+      "max_s": 0.5351880250000249
     }
   },
   "results": [
@@ -24,10 +12,7 @@
       "tipo": "interface",
       "text": "Your session has expired. Please sign in again to continue.",
       "out": {
-        "gemma3:1b + few-shot": "Sua sessão expirou. Por favor, faça login novamente para continuar.",
-        "gemma3:1b-it-qat + few-shot": "Sua sessão expirou. Por favor, faça login novamente para continuar.",
-        "gemma3:1b-it-q8_0 + few-shot": "Sua sessão expirou. Por favor, faça login novamente para continuar.",
-        "gemma3:1b-it-fp16 + few-shot": "Sua sessão expirou. Por favor, faça login novamente para continuar."
+        "gemma3:1b-it-q8_0": "Sua sessão expirou. Por favor, faça login novamente para continuar."
       }
     },
     {
@@ -36,10 +21,7 @@
       "tipo": "jogo",
       "text": "Stay close to me. The bridge won't hold both of us, so you'll have to cross first.",
       "out": {
-        "gemma3:1b + few-shot": "Mantenha-se perto de mim. A ponte não vai segurar os dois de nós, então você terá que cruzar primeiro.",
-        "gemma3:1b-it-qat + few-shot": "Fique perto de mim. A ponte não vai suportar ambos, então você terá que atravessar primeiro.",
-        "gemma3:1b-it-q8_0 + few-shot": "Mantenha-se perto de mim. A ponte não vai segurar os dois de nós, então você terá que cruzar primeiro.",
-        "gemma3:1b-it-fp16 + few-shot": "Mantenha-se perto de mim. A ponte não vai segurar os dois de nós, então você terá que cruzar primeiro."
+        "gemma3:1b-it-q8_0": "Mantenha-se perto de mim. A ponte não vai segurar os dois de nós, então você terá que cruzar primeiro."
       }
     },
     {
@@ -48,10 +30,7 @@
       "tipo": "técnico",
       "text": "If the build fails, try clearing the cache and running the installer with administrator privileges.",
       "out": {
-        "gemma3:1b + few-shot": "Se o build falhar, tente limpar o cache e executar o instalador com privilégios de administrador.",
-        "gemma3:1b-it-qat + few-shot": "Se o build falhar, tente limpar o cache e executar o instalador com privilégios de administrador.",
-        "gemma3:1b-it-q8_0 + few-shot": "Se o build falhar, tente limpar o cache e executar o instalador com privilégios de administrador.",
-        "gemma3:1b-it-fp16 + few-shot": "Se o build falhar, tente limpar o cache e executar o instalador com privilégios de administrador."
+        "gemma3:1b-it-q8_0": "Se o build falhar, tente limpar o cache e executar o instalador com privilégios de administrador."
       }
     },
     {
@@ -60,10 +39,7 @@
       "tipo": "gíria",
       "text": "lol that boss fight was insane, I almost rage quit twice",
       "out": {
-        "gemma3:1b + few-shot": "Haha, aquela luta contra o chefe foi incrível, quase me desmaiando duas vezes.",
-        "gemma3:1b-it-qat + few-shot": "Haha, aquela luta contra o chefe foi incrível, quase me fazi rage quit duas vezes.",
-        "gemma3:1b-it-q8_0 + few-shot": "Haha, aquela luta contra o chefe foi insana, quase comecei a desistir duas vezes.",
-        "gemma3:1b-it-fp16 + few-shot": "Haha, aquela luta contra o chefe foi de tirar o fôlego, quase comecei a desistir duas vezes."
+        "gemma3:1b-it-q8_0": "Haha, aquela luta contra o chefe foi insana, quase comecei a desistir duas vezes."
       }
     },
     {
@@ -72,10 +48,7 @@
       "tipo": "expressão",
       "text": "Don't beat around the bush. Just tell me what happened.",
       "out": {
-        "gemma3:1b + few-shot": "Não me prenda. Só me diga o que aconteceu.",
-        "gemma3:1b-it-qat + few-shot": "Não precisa me dar rodeios. Só me diga o que aconteceu.",
-        "gemma3:1b-it-q8_0 + few-shot": "Não me venha com rodeios. Só me diga o que aconteceu.",
-        "gemma3:1b-it-fp16 + few-shot": "Não jogue pelos baldes. Só me diga o que aconteceu."
+        "gemma3:1b-it-q8_0": "Não me venha com rodeios. Só me diga o que aconteceu."
       }
     },
     {
@@ -84,10 +57,7 @@
       "tipo": "notícia",
       "text": "The central bank kept interest rates unchanged on Wednesday, citing persistent inflation in the services sector.",
       "out": {
-        "gemma3:1b + few-shot": "O Banco Central manteve as taxas de juros estáveis nesta quarta-feira, citando a inflação persistente no setor de serviços.",
-        "gemma3:1b-it-qat + few-shot": "O Banco Central manteve as taxas de juros constantes na quarta-feira, citando a inflação persistente no setor de serviços.",
-        "gemma3:1b-it-q8_0 + few-shot": "O Banco Central manteve as taxas de juros estáveis nesta quarta-feira, citando a inflação persistente no setor de serviços.",
-        "gemma3:1b-it-fp16 + few-shot": "O Banco Central manteve as taxas de juros estáveis nesta quarta-feira, citando a inflação persistente no setor de serviços."
+        "gemma3:1b-it-q8_0": "O Banco Central manteve as taxas de juros estáveis nesta quarta-feira, citando a inflação persistente no setor de serviços."
       }
     },
     {
@@ -96,10 +66,7 @@
       "tipo": "interface",
       "text": "Die Datei konnte nicht gespeichert werden, da nicht genügend Speicherplatz vorhanden ist.",
       "out": {
-        "gemma3:1b + few-shot": "O arquivo não pôde ser salvo porque não havia espaço suficiente.",
-        "gemma3:1b-it-qat + few-shot": "O arquivo não pôde ser salvo porque não havia espaço suficiente.",
-        "gemma3:1b-it-q8_0 + few-shot": "O arquivo não pôde ser salvo porque não havia espaço suficiente.",
-        "gemma3:1b-it-fp16 + few-shot": "O arquivo não pôde ser salvo, pois não havia espaço suficiente."
+        "gemma3:1b-it-q8_0": "O arquivo não pôde ser salvo porque não havia espaço suficiente."
       }
     },
     {
@@ -108,10 +75,7 @@
       "tipo": "jogo",
       "text": "Du hast den Schlüssel gefunden? Gut, dann lass uns keine Zeit verlieren.",
       "out": {
-        "gemma3:1b + few-shot": "Você encontrou a chave? Ótimo, então vamos não perder tempo.",
-        "gemma3:1b-it-qat + few-shot": "Você encontrou a chave? Ótimo, então vamos sair correndo.",
-        "gemma3:1b-it-q8_0 + few-shot": "Você encontrou a chave? Ótimo, então vamos não perder tempo.",
-        "gemma3:1b-it-fp16 + few-shot": "Você encontrou a chave? Ótimo, então vamos não perder tempo."
+        "gemma3:1b-it-q8_0": "Você encontrou a chave? Ótimo, então vamos não perder tempo."
       }
     },
     {
@@ -120,10 +84,7 @@
       "tipo": "conversa",
       "text": "Ich hab heute echt keinen Bock mehr, lass uns morgen weitermachen.",
       "out": {
-        "gemma3:1b + few-shot": "Eu não tenho mais vontade hoje, vamos continuar amanhã?",
-        "gemma3:1b-it-qat + few-shot": "Eu não tenho mais vontade de hoje. Vamos continuar amanhã.",
-        "gemma3:1b-it-q8_0 + few-shot": "Eu não tenho mais vontade hoje. Vamos continuar amanhã.",
-        "gemma3:1b-it-fp16 + few-shot": "Eu não tenho mais vontade hoje, vamos continuar amanhã."
+        "gemma3:1b-it-q8_0": "Eu não tenho mais vontade hoje. Vamos continuar amanhã."
       }
     },
     {
@@ -132,10 +93,7 @@
       "tipo": "notícia",
       "text": "Die Bundesregierung plant, die Förderung für Elektroautos im kommenden Jahr auszuweiten.",
       "out": {
-        "gemma3:1b + few-shot": "O governo federal planeja expandir o apoio para carros elétricos no próximo ano.",
-        "gemma3:1b-it-qat + few-shot": "O governo federal planeja ampliar o financiamento para carros elétricos no próximo ano.",
-        "gemma3:1b-it-q8_0 + few-shot": "O governo federal planeja expandir o financiamento para carros elétricos no próximo ano.",
-        "gemma3:1b-it-fp16 + few-shot": "O governo federal planeja expandir o financiamento para carros elétricos no próximo ano."
+        "gemma3:1b-it-q8_0": "O governo federal planeja expandir o financiamento para carros elétricos no próximo ano."
       }
     },
     {
@@ -144,10 +102,7 @@
       "tipo": "interface",
       "text": "保存されていない変更があります。終了してもよろしいですか？",
       "out": {
-        "gemma3:1b + few-shot": "Há alterações não salvas. É possível encerrar e continuar?",
-        "gemma3:1b-it-qat + few-shot": "As alterações não foram salvas. Você pode encerrar e tudo bem?",
-        "gemma3:1b-it-q8_0 + few-shot": "Mudanças não salvas estão presentes. É tudo bem se eu terminar?",
-        "gemma3:1b-it-fp16 + few-shot": "Mudanças não salvas estão presentes. É tudo bem se eu terminar?"
+        "gemma3:1b-it-q8_0": "Mudanças não salvas estão presentes. É tudo bem se eu terminar?"
       }
     },
     {
@@ -156,10 +111,7 @@
       "tipo": "jogo",
       "text": "この扉の先には強い魔物がいる。準備ができたら声をかけてくれ。",
       "out": {
-        "gemma3:1b + few-shot": "A porta à frente tem um monstro forte. Preste atenção quando estiver pronto.",
-        "gemma3:1b-it-qat + few-shot": "Essa porta tem um monstro forte. Se você estiver pronto, grite!",
-        "gemma3:1b-it-q8_0 + few-shot": "Essa porta tem um monstro forte por trás. Quando estiver pronto, fale.",
-        "gemma3:1b-it-fp16 + few-shot": "Aquele que guarda esta porta tem um monstro forte. Quando estiver pronto, fale."
+        "gemma3:1b-it-q8_0": "Essa porta tem um monstro forte por trás. Quando estiver pronto, fale."
       }
     },
     {
@@ -168,10 +120,7 @@
       "tipo": "mangá",
       "text": "べ、別にあんたのために作ったわけじゃないんだからね！",
       "out": {
-        "gemma3:1b + few-shot": "Não é por causa de você que eu fiz isso, tá?",
-        "gemma3:1b-it-qat + few-shot": "Não, não é por causa de você que fiz isso.",
-        "gemma3:1b-it-q8_0 + few-shot": "Não é por causa de você, é claro!",
-        "gemma3:1b-it-fp16 + few-shot": "Não é por causa de você, é claro!"
+        "gemma3:1b-it-q8_0": "Não é por causa de você, é claro!"
       }
     },
     {
@@ -180,10 +129,7 @@
       "tipo": "conversa",
       "text": "昨日の配信見た？めっちゃ面白かったよね。",
       "out": {
-        "gemma3:1b + few-shot": "Você viu o meu streaming ontem? Foi muito legal, né?",
-        "gemma3:1b-it-qat + few-shot": "Você assistiu ao meu vídeo de ontem? Foi muito divertido, não?",
-        "gemma3:1b-it-q8_0 + few-shot": "Vi o seu streaming ontem? Foi muito divertido, né?",
-        "gemma3:1b-it-fp16 + few-shot": "Vi o seu streaming ontem? Foi muito divertido, né?"
+        "gemma3:1b-it-q8_0": "Vi o seu streaming ontem? Foi muito divertido, né?"
       }
     },
     {
@@ -192,10 +138,7 @@
       "tipo": "notícia",
       "text": "政府は来年度から育児支援を拡充する方針を発表した。",
       "out": {
-        "gemma3:1b + few-shot": "O governo anunciou uma expansão do apoio à parentalidade para o próximo ano.",
-        "gemma3:1b-it-qat + few-shot": "O governo anunciou um plano para expandir o apoio à parentalidade para o próximo ano.",
-        "gemma3:1b-it-q8_0 + few-shot": "O governo anunciou uma expansão do apoio à parentalidade para o próximo ano.",
-        "gemma3:1b-it-fp16 + few-shot": "O governo anunciou uma expansão do apoio à parentalidade para o próximo ano."
+        "gemma3:1b-it-q8_0": "O governo anunciou uma expansão do apoio à parentalidade para o próximo ano."
       }
     },
     {
@@ -204,10 +147,7 @@
       "tipo": "interface",
       "text": "네트워크 연결을 확인한 후 다시 시도해 주세요.",
       "out": {
-        "gemma3:1b + few-shot": "Verifique a conexão de rede e tente novamente.",
-        "gemma3:1b-it-qat + few-shot": "Verifique a conexão de rede e tente novamente.",
-        "gemma3:1b-it-q8_0 + few-shot": "Verifique a conexão de rede e tente novamente.",
-        "gemma3:1b-it-fp16 + few-shot": "Verifique a conexão de rede e tente novamente."
+        "gemma3:1b-it-q8_0": "Verifique a conexão de rede e tente novamente."
       }
     },
     {
@@ -216,10 +156,7 @@
       "tipo": "jogo",
       "text": "포션이 부족해. 마을로 돌아가서 보급을 받자.",
       "out": {
-        "gemma3:1b + few-shot": "A poção está acabando. Vá para a vila e peça por suprimentos.",
-        "gemma3:1b-it-qat + few-shot": "Poção está acabando. Vá para a vila e peça uma distribuição.",
-        "gemma3:1b-it-q8_0 + few-shot": "A poção está acabando. Vamos voltar para o vilarejo para receber a distribuição.",
-        "gemma3:1b-it-fp16 + few-shot": "A poção está acabando. Vamos voltar para o vilarejo para receber a distribuição."
+        "gemma3:1b-it-q8_0": "A poção está acabando. Vamos voltar para o vilarejo para receber a distribuição."
       }
     },
     {
@@ -228,10 +165,7 @@
       "tipo": "conversa",
       "text": "오늘 진짜 피곤하다. 그냥 집에서 쉬고 싶어.",
       "out": {
-        "gemma3:1b + few-shot": "Hoje estou realmente cansado. Eu queria só ficar em casa.",
-        "gemma3:1b-it-qat + few-shot": "Hoje eu estou realmente cansado. Eu queria descansar em casa.",
-        "gemma3:1b-it-q8_0 + few-shot": "Hoje eu estou realmente cansado. Eu queria só ficar em casa.",
-        "gemma3:1b-it-fp16 + few-shot": "Hoje eu estou realmente cansado. Eu queria só ficar em casa."
+        "gemma3:1b-it-q8_0": "Hoje eu estou realmente cansado. Eu queria só ficar em casa."
       }
     },
     {
@@ -240,10 +174,7 @@
       "tipo": "drama",
       "text": "나한테 왜 그랬어? 우리 친구였잖아.",
       "out": {
-        "gemma3:1b + few-shot": "Por que me fez isso? Eu era seu amigo.",
-        "gemma3:1b-it-qat + few-shot": "Como você me tratou? Você era meu amigo?",
-        "gemma3:1b-it-q8_0 + few-shot": "Por que aconteceu comigo? Você era meu amigo.",
-        "gemma3:1b-it-fp16 + few-shot": "Por que aconteceu comigo? Você era meu amigo."
+        "gemma3:1b-it-q8_0": "Por que aconteceu comigo? Você era meu amigo."
       }
     },
     {
@@ -252,10 +183,7 @@
       "tipo": "notícia",
       "text": "서울시는 다음 달부터 심야 버스 노선을 확대한다고 밝혔다.",
       "out": {
-        "gemma3:1b + few-shot": "A prefeitura de Seul anunciou que expandirá as linhas de ônibus de ônibus deurno para a noite a partir do próximo mês.",
-        "gemma3:1b-it-qat + few-shot": "A prefeitura de Seul anunciou que expandirá as linhas de ônibus deurno para a noite a partir do próximo mês.",
-        "gemma3:1b-it-q8_0 + few-shot": "A prefeitura de Seul anunciou que expandirá as linhas de ônibus de ônibus de período noturno a partir do próximo mês.",
-        "gemma3:1b-it-fp16 + few-shot": "A prefeitura de Seul anunciou que expandirá as linhas de ônibus de ônibus de período noturno a partir do próximo mês."
+        "gemma3:1b-it-q8_0": "A prefeitura de Seul anunciou que expandirá as linhas de ônibus de ônibus de período noturno a partir do próximo mês."
       }
     }
   ]
