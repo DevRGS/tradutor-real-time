@@ -1,0 +1,40 @@
+[project]
+name = "tradutor"
+version = "0.1.0"
+description = "Tradutor para PT-BR com atalho global (texto selecionado ou print de região), usando modelo local ≤1B"
+authors = [
+    { name = "DevRGS", email = "rafael.g.santos2120@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dbus-fast>=5.2.0",
+    "httpx>=0.29.0",
+    "onnxruntime>=1.32.0",
+    "pyside6-essentials>=6.12.1",
+    "rapidocr>=3.10.1",
+]
+
+[project.scripts]
+tradutor = "tradutor.app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[dependency-groups]
+bench = [
+    "ctranslate2>=4.9.3",
+    "sentencepiece>=0.2.3",
+    "transformers>=5.27.1",
+]
+convert = [
+    "torch>=2.15.0",
+]

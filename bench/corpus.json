@@ -1,0 +1,22 @@
+[
+  {"id": "en-ui", "lang": "en", "tipo": "interface", "text": "Your session has expired. Please sign in again to continue."},
+  {"id": "en-game", "lang": "en", "tipo": "jogo", "text": "Stay close to me. The bridge won't hold both of us, so you'll have to cross first."},
+  {"id": "en-tech", "lang": "en", "tipo": "técnico", "text": "If the build fails, try clearing the cache and running the installer with administrator privileges."},
+  {"id": "en-slang", "lang": "en", "tipo": "gíria", "text": "lol that boss fight was insane, I almost rage quit twice"},
+  {"id": "en-idiom", "lang": "en", "tipo": "expressão", "text": "Don't beat around the bush. Just tell me what happened."},
+  {"id": "en-news", "lang": "en", "tipo": "notícia", "text": "The central bank kept interest rates unchanged on Wednesday, citing persistent inflation in the services sector."},
+  {"id": "de-ui", "lang": "de", "tipo": "interface", "text": "Die Datei konnte nicht gespeichert werden, da nicht genügend Speicherplatz vorhanden ist."},
+  {"id": "de-game", "lang": "de", "tipo": "jogo", "text": "Du hast den Schlüssel gefunden? Gut, dann lass uns keine Zeit verlieren."},
+  {"id": "de-casual", "lang": "de", "tipo": "conversa", "text": "Ich hab heute echt keinen Bock mehr, lass uns morgen weitermachen."},
+  {"id": "de-news", "lang": "de", "tipo": "notícia", "text": "Die Bundesregierung plant, die Förderung für Elektroautos im kommenden Jahr auszuweiten."},
+  {"id": "ja-ui", "lang": "ja", "tipo": "interface", "text": "保存されていない変更があります。終了してもよろしいですか？"},
+  {"id": "ja-game", "lang": "ja", "tipo": "jogo", "text": "この扉の先には強い魔物がいる。準備ができたら声をかけてくれ。"},
+  {"id": "ja-manga", "lang": "ja", "tipo": "mangá", "text": "べ、別にあんたのために作ったわけじゃないんだからね！"},
+  {"id": "ja-casual", "lang": "ja", "tipo": "conversa", "text": "昨日の配信見た？めっちゃ面白かったよね。"},
+  {"id": "ja-news", "lang": "ja", "tipo": "notícia", "text": "政府は来年度から育児支援を拡充する方針を発表した。"},
+  {"id": "ko-ui", "lang": "ko", "tipo": "interface", "text": "네트워크 연결을 확인한 후 다시 시도해 주세요."},
+  {"id": "ko-game", "lang": "ko", "tipo": "jogo", "text": "포션이 부족해. 마을로 돌아가서 보급을 받자."},
+  {"id": "ko-casual", "lang": "ko", "tipo": "conversa", "text": "오늘 진짜 피곤하다. 그냥 집에서 쉬고 싶어."},
+  {"id": "ko-drama", "lang": "ko", "tipo": "drama", "text": "나한테 왜 그랬어? 우리 친구였잖아."},
+  {"id": "ko-news", "lang": "ko", "tipo": "notícia", "text": "서울시는 다음 달부터 심야 버스 노선을 확대한다고 밝혔다."}
+]
